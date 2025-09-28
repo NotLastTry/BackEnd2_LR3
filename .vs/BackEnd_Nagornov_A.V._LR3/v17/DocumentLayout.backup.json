@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\3\\BackEnd_Nagornov_A.V._LR3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A6FDD75-B758-4A77-A663-6E05C12C8E6A}|BackEnd_Nagornov_A.V._LR3.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\3\\BackEnd_Nagornov_A.V._LR3\\functions.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8A6FDD75-B758-4A77-A663-6E05C12C8E6A}|BackEnd_Nagornov_A.V._LR3.pyproj|solutionrelative:functions.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A6FDD75-B758-4A77-A663-6E05C12C8E6A}|BackEnd_Nagornov_A.V._LR3.pyproj|D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\3\\BackEnd_Nagornov_A.V._LR3\\run.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8A6FDD75-B758-4A77-A663-6E05C12C8E6A}|BackEnd_Nagornov_A.V._LR3.pyproj|solutionrelative:run.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "functions.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\3\\BackEnd_Nagornov_A.V._LR3\\functions.py",
+              "RelativeDocumentMoniker": "functions.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\3\\BackEnd_Nagornov_A.V._LR3\\functions.py",
+              "RelativeToolTip": "functions.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-28T13:15:59.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "run.py",
+              "DocumentMoniker": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\3\\BackEnd_Nagornov_A.V._LR3\\run.py",
+              "RelativeDocumentMoniker": "run.py",
+              "ToolTip": "D:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\Labs\\3_year\\5_semester\\Backend\\3\\BackEnd_Nagornov_A.V._LR3\\run.py",
+              "RelativeToolTip": "run.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-28T13:15:26.96Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
